@@ -1,0 +1,9 @@
+flask
+flask-pymongo
+flask-cors
+bcrypt
+python-dotenv
+face-recognition
+opencv-python
+numpy
+xgboost
